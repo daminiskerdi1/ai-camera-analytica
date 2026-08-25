@@ -1,0 +1,22 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/app", "destination": "/app.html" },
+    { "source": "/api/demo/request", "destination": "/api/demo-request" },
+    { "source": "/api/reports/generate", "destination": "/api/reports-generate" },
+    { "source": "/api/alerts/:id/resolve", "destination": "/api/alerts-resolve?id=:id" },
+    { "source": "/api/export/traffic.csv", "destination": "/api/export-traffic" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
+    }
+  ]
+}

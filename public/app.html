@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dashboard • AI Camera Analytica</title><link rel="stylesheet" href="/styles.css"></head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar"><a class="brand" href="/"><span class="brand-mark">◉</span><span>AI Camera<br>Analytica</span></a>
+      <nav class="side-nav"><button class="side-link active" data-page="overview">Overview</button><button class="side-link" data-page="analytics">Analytics</button><button class="side-link" data-page="locations">Locations</button><button class="side-link" data-page="cameras">Cameras</button><button class="side-link" data-page="reports">Reports</button><button class="side-link" data-page="alerts">Alerts</button><button class="side-link" data-page="settings">Settings</button></nav>
+      <div class="side-footer"><span class="pill"><i class="dot"></i> System operational</span><p>Privacy-first demo environment</p></div>
+    </aside>
+    <main class="app-main"><header class="topbar"><button class="mobile-toggle" id="mobile-toggle" aria-label="Open menu">☰</button><select class="location-select" id="location-select" aria-label="Active location"></select><div class="user-chip"><span class="avatar">EH</span><div><strong style="font-size:13px">Elira Hoxha</strong><br><small style="color:var(--muted)">Business Admin</small></div></div></header><section class="content" id="content"></section></main>
+  </div>
+  <div class="toast" id="toast"></div><script src="/dashboard.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,14 @@
+{
+  "name": "ai-camera-analytica",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Privacy-first Edge AI and cloud analytics MVP for retail and hospitality.",
+  "scripts": {
+    "dev": "vercel dev",
+    "test": "node --test tests-vercel/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
